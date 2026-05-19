@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RESTful API backend">
+    <title>API Service - MyApp40</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Arial', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #56ab2f 0%, #a8e063 100%);
+            display: flex; align-items: center; justify-content: center; min-height: 100vh;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            background: white;
+            padding: 50px;
+            border-radius: 0;
+            box-shadow: none;
+            max-width: 800px; text-align: center;
+        }
+        header {
+            background: linear-gradient(135deg, #56ab2f, #a8e063);
+            color: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+        }
+        h1 { font-size: 2.5em; margin-bottom: 10px; }
+        .tagline { font-size: 1.2em; opacity: 0.95; }
+        .badge {
+            display: inline-block;
+            background: #a8e063;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            margin: 5px;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+        .features {
+            margin: 30px 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        .feature {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #56ab2f;
+            transition: transform 0.3s;
+        }
+        .feature:hover { transform: translateY(-5px); }
+        .feature strong { color: #56ab2f; display: block; margin-bottom: 8px; }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        .stat {
+            text-align: center;
+            padding: 15px;
+            min-width: 120px;
+        }
+        .stat-value { font-size: 2em; font-weight: bold; color: #56ab2f; }
+        .stat-label { color: #636e72; font-size: 0.9em; }
+        footer {
+            margin-top: 40px;
+            padding: 20px;
+            text-align: center;
+            color: #636e72;
+            border-top: 2px solid #f0f0f0;
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 1.8em; }
+            .features { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔌 API Service</h1>
+            <p class="tagline">RESTful API backend</p>
+        </header>
+        
+        <div>
+            <span class="badge">v1.4.0</span>
+            <span class="badge">ID: Y8YFOOJL</span>
+            <span class="badge">Build: 6790</span>
+        </div>
+        
+        <div class="features">
+            <div class="feature"><strong>✓</strong> Responsive Design</div><div class="feature"><strong>✓</strong> Fast Performance</div><div class="feature"><strong>✓</strong> Secure Authentication</div><div class="feature"><strong>✓</strong> Cloud Integration</div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat">
+                <div class="stat-value">295+</div>
+                <div class="stat-label">Users</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">442</div>
+                <div class="stat-label">Downloads</div>
+            </div>
+            <div class="stat">
+                <div class="stat-value">236</div>
+                <div class="stat-label">Stars</div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 MyApp40. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.85em;">Built with ❤️ by dilshodsattar26-arch</p>
+            <p style="margin-top: 5px; font-size: 0.8em; color: #b2bec3;">#Y8YFOOJL</p>
+        </footer>
+    </div>
+</body>
+</html>
